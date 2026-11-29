@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0007-reverse-integer](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0007-reverse-integer) |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
+| [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0746-min-cost-climbing-stairs) |
+| [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
 ## Recursion
 |  |
 | ------- |
@@ -56,4 +58,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
+| [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
+## Combinatorics
+|  |
+| ------- |
+| [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
 <!---LeetCode Topics End-->

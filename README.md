@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0007-reverse-integer](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0007-reverse-integer) |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
+| [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -39,12 +40,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
+| [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
+| [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
 ## Game Theory
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
+| [0746-min-cost-climbing-stairs](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0746-min-cost-climbing-stairs) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Two Pointers
 |  |
@@ -41,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0746-min-cost-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |

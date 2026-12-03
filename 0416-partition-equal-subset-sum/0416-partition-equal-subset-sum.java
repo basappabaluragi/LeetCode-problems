@@ -11,21 +11,15 @@ class Solution {
         }
         int target=sum/2;
 
-        boolean[][] dp=new boolean[n+1][target+1];
+        boolean[] dp = new boolean[target + 1];
+          dp[0] = true;
 
-        for(int i=0;i<=n;i++){
-            dp[i][0]=true;
-        }
-        for(int i=1;i<=n;i++){
-            for(int j=1;j<=target;j++){
-                dp[i][j]=dp[i-1][j];
-
-                if(nums[i-1]<=j){
-                    dp[i][j]=dp[i][j] || dp[i-1][j-nums[i-1]];
-                }
+        for(int num : nums){
+            for(int i = target; i >= num; i--){
+                  dp[i] = dp[i] || dp[i - num];
             }
         }
-        return dp[n][target];
+     return dp[target];
 
         
     }

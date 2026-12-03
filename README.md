@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0198-house-robber) |
 | [0403-frog-jump](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
 | [0518-coin-change-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0746-min-cost-climbing-stairs) |
@@ -54,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0198-house-robber) |
 | [0403-frog-jump](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0518-coin-change-ii) |
@@ -89,9 +91,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Knapsack Problem
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0518-coin-change-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->

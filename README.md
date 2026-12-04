@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0064-minimum-path-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0198-house-robber) |
 | [0403-frog-jump](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
@@ -55,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0064-minimum-path-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0198-house-robber) |
 | [0403-frog-jump](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
@@ -106,4 +108,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0474-ones-and-zeroes) |
+## Greedy
+|  |
+| ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 <!---LeetCode Topics End-->

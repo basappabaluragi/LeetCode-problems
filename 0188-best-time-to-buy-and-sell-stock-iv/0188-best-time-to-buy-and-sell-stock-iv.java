@@ -13,19 +13,15 @@ class Solution {
             }
             return profit;
         }
-        int[] buy = new int[k + 1];
-        int[] sell = new int[k + 1];
-
-        Arrays.fill(buy, Integer.MIN_VALUE);
-
-        for (int price : p) {
-            for (int j = 1; j <= k; j++) {
-                buy[j] = Math.max(buy[j], sell[j - 1] - price);
-                sell[j] = Math.max(sell[j], buy[j] + price);
+        int[][] dp= new int[k+1][n];
+        for(int i=1;i<=k;i++){
+            int maxdiff=-p[0];
+            for(int j=1;j<n;j++){
+                dp[i][j]=Math.max(dp[i][j-1],p[j]+maxdiff);
+                maxdiff=Math.max(maxdiff,dp[i-1][j]-p[j]);
             }
         }
-
-        return sell[k];
+        return dp[k][n-1];
         
     }
 }

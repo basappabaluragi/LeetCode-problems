@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0198-house-robber) |
+| [0283-move-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0283-move-zeroes) |
 | [0403-frog-jump](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0474-ones-and-zeroes) |
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0283-move-zeroes) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Math
 |  |

@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0474-ones-and-zeroes) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -73,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0746-min-cost-climbing-stairs) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
 ## Recursion
 |  |
@@ -120,4 +122,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->

@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0120-triangle) |
@@ -36,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0001-two-sum) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## String
 |  |

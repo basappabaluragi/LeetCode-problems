@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0001-two-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -59,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0120-triangle) |
@@ -121,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->

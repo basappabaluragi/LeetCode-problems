@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0001-two-sum) |
+| [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0064-minimum-path-sum) |
@@ -28,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
 | [0283-move-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0283-move-zeroes) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Math
@@ -61,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0062-unique-paths) |
@@ -132,4 +135,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0560-subarray-sum-equals-k) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->

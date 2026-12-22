@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0055-jump-game) |
@@ -30,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0283-move-zeroes) |
@@ -154,4 +156,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0584-find-customer-referee](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1757-recyclable-and-low-fat-products) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->

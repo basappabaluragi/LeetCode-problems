@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0053-maximum-subarray](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0075-sort-colors) |
 | [0120-triangle](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -33,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0015-3sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0283-move-zeroes) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
@@ -160,4 +162,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0015-3sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

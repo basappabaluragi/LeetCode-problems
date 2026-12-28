@@ -1,14 +1,23 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
+        Set<Integer> seen = new HashSet<>();
 
-        Map<Integer,Integer> map=new HashMap<>();
-
-        for(int i=0;i<nums.length;i++){
-            if(map.containsKey(target-nums[i])){
-                return new int[]{map.get(target-nums[i]),i};
+        for (int i = 0; i < nums.length; i++) {
+        
+            if (seen.contains( target - nums[i])) {
+                
+                for (int j = 0; j < i; j++) {
+                    if (nums[j] ==  target - nums[i]) {
+                        return new int[] { j, i };
+                    }
+                }
             }
-            map.put(nums[i],i);
+
+            seen.add(nums[i]);
         }
-        return new int[]{};       
+
+        return new int[] {};
     }
 }
+
+  

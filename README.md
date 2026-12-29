@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0198-house-robber) |
+| [0239-sliding-window-maximum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0283-move-zeroes) |
 | [0403-frog-jump](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
@@ -68,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -203,4 +205,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->

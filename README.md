@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0713-subarray-product-less-than-k](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0713-subarray-product-less-than-k) |
 | [0746-min-cost-climbing-stairs](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0746-min-cost-climbing-stairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/basappabaluragi/LeetCode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -60,11 +61,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0001-two-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0474-ones-and-zeroes) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
@@ -221,4 +224,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0239-sliding-window-maximum) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->

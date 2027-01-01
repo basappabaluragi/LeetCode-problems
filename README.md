@@ -175,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/basappabaluragi/LeetCode-problems/tree/master/1004-max-consecutive-ones-iii) |
 ## Database
@@ -229,4 +230,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/basappabaluragi/LeetCode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/basappabaluragi/LeetCode-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
